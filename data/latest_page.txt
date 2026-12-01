@@ -286,7 +286,7 @@ TA 12
 TA 12
 TA 12
 TA 12
-TA 12HC
+TA 12HC (Doe Only)
 TA 13
 TA 13
 TA 13
@@ -4065,7 +4065,7 @@ Fishing Parent
 	
 Cantonment Area
 	
-Closed
+Open
 	
 Area
 	
@@ -4076,7 +4076,7 @@ Fishing Parent
 	
 Clarksville Base
 	
-Closed
+Open
 	
 Area
 	
@@ -5009,7 +5009,7 @@ Area
 
 Handicap Area Parent
 	
-TA 12HC
+TA 12HC (Doe Only)
 	
 Closed
 	
