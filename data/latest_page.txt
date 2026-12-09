@@ -6,19 +6,19 @@ NOTICE: AREAS DISPLAYING RED ON THE INTERACTIVE MAP OR AREA STATUS LIST ARE CLOS
 
 This policy is set by the installation for the safety of both military and recreational activities.
 
-Tuesday, December 08
+Wednesday, December 09
 
 
-AREA STATUS FOR TODAY 12-08-26
+AREA STATUS FOR TODAY 12-09-26
  PRINT
 Date
-Today 12-08-26
-Tomorrow 12-09-26
-Thursday 12-10-26
+Today 12-09-26
+Tomorrow 12-10-26
 Friday 12-11-26
 Saturday 12-12-26
 Sunday 12-13-26
 Monday 12-14-26
+Tuesday 12-15-26
 Status
 Open
 Closed
@@ -4080,7 +4080,7 @@ Open
 	
 Area
 	
-1 checked in
+0 checked in
 
 
 Fishing Parent
