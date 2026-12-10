@@ -196,7 +196,6 @@ TA 07
 TA 07
 TA 07 (ARCHERY)
 TA 07 - ARCHERY ONLY
-TA 08
 TA 08A
 TA 08A
 TA 08A
@@ -212,6 +211,7 @@ TA 08A
 TA 08A
 TA 08A (ARCHERY)
 TA 08AHC
+TA 08B
 TA 08B
 TA 08B
 TA 08B
@@ -967,7 +967,7 @@ Open
 	
 Area
 	
-3 checked in (5 max)
+5 checked in (5 max)
 
 
 Deer Hunting - Archery Only Parent
@@ -978,7 +978,7 @@ Open
 	
 Area
 	
-2 checked in (5 max)
+3 checked in (5 max)
 
 
 Deer Hunting - Archery Only Parent
@@ -989,7 +989,7 @@ Open
 	
 Area
 	
-1 checked in (3 max)
+2 checked in (3 max)
 
 
 Deer Hunting - Archery Only Parent
@@ -1099,7 +1099,7 @@ Open
 	
 Area
 	
-3 checked in (4 max)
+2 checked in (4 max)
 
 
 Deer Hunting - Archery Only Parent
@@ -1550,7 +1550,7 @@ Open
 	
 Area
 	
-9 checked in (31 max)
+7 checked in (31 max)
 
 
 Deer Hunting - Archery Only Parent
@@ -1759,7 +1759,7 @@ Open
 	
 Area
 	
-7 checked in (8 max)
+8 checked in (8 max)
 
 
 Deer Hunting Parent
@@ -4069,7 +4069,7 @@ Open
 	
 Area
 	
-0 checked in
+1 checked in
 
 
 Fishing Parent
@@ -4080,7 +4080,7 @@ Open
 	
 Area
 	
-0 checked in
+1 checked in
 
 
 Fishing Parent
@@ -5015,7 +5015,7 @@ Open
 	
 Area
 	
-2 checked in (3 max)
+1 checked in (3 max)
 
 
 Handicap Area Parent
@@ -5702,7 +5702,7 @@ Area
 
 Quail Hunting Parent
 	
-TA 08
+TA 08A
 	
 Closed
 	
@@ -5713,7 +5713,7 @@ Area
 
 Quail Hunting Parent
 	
-TA 08A
+TA 08B
 	
 Closed
 	
@@ -5906,7 +5906,7 @@ Open
 	
 Area
 	
-1 checked in (1 max)
+0 checked in (1 max)
 
 
 Quail Hunting Parent
@@ -5917,7 +5917,7 @@ Open
 	
 Area
 	
-1 checked in (1 max)
+0 checked in (1 max)
 
 
 Quail Hunting Parent
@@ -6841,7 +6841,7 @@ Open
 	
 Area
 	
-1 checked in (20 max)
+0 checked in (20 max)
 
 
 Small Game Hunting Parent
