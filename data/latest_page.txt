@@ -967,7 +967,7 @@ Open
 	
 Area
 	
-1 checked in (5 max)
+3 checked in (5 max)
 
 
 Deer Hunting - Archery Only Parent
@@ -978,7 +978,7 @@ Open
 	
 Area
 	
-5 checked in (5 max)
+2 checked in (5 max)
 
 
 Deer Hunting - Archery Only Parent
@@ -989,7 +989,7 @@ Open
 	
 Area
 	
-2 checked in (3 max)
+3 checked in (3 max)
 
 
 Deer Hunting - Archery Only Parent
@@ -1099,7 +1099,7 @@ Open
 	
 Area
 	
-3 checked in (4 max)
+1 checked in (4 max)
 
 
 Deer Hunting - Archery Only Parent
@@ -1561,7 +1561,7 @@ Open
 	
 Area
 	
-7 checked in (10 max)
+6 checked in (10 max)
 
 
 Deer Hunting Parent
@@ -2265,7 +2265,7 @@ Open
 	
 Area
 	
-13 checked in (29 max)
+6 checked in (29 max)
 
 
 Doe Only Hunting Parent
@@ -2342,7 +2342,7 @@ Open
 	
 Area
 	
-3 checked in (5 max)
+2 checked in (5 max)
 
 
 Doe Only Hunting Parent
@@ -2353,7 +2353,7 @@ Open
 	
 Area
 	
-5 checked in (8 max)
+3 checked in (8 max)
 
 
 Doe Only Hunting Parent
@@ -2430,7 +2430,7 @@ Open
 	
 Area
 	
-14 checked in (31 max)
+13 checked in (31 max)
 
 
 Doe Only Hunting Parent
@@ -4993,7 +4993,7 @@ Open
 	
 Area
 	
-2 checked in (2 max)
+0 checked in (2 max)
 
 
 Handicap Area Parent
@@ -5015,7 +5015,7 @@ Open
 	
 Area
 	
-2 checked in (3 max)
+1 checked in (3 max)
 
 
 Handicap Area Parent
@@ -5158,7 +5158,7 @@ Open
 	
 Area
 	
-1 checked in (2 max)
+0 checked in (2 max)
 
 
 Predator Hunting Parent
@@ -6830,7 +6830,7 @@ Open
 	
 Area
 	
-1 checked in (20 max)
+2 checked in (20 max)
 
 
 Small Game Hunting Parent
@@ -8106,7 +8106,7 @@ Open
 	
 Area
 	
-0 checked in (1 max)
+1 checked in (1 max)
 
 
 Waterfowl Hunting Parent
