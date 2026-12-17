@@ -286,7 +286,7 @@ TA 12
 TA 12
 TA 12
 TA 12
-TA 12HC
+TA 12HC (DOE ONLY)
 TA 13
 TA 13
 TA 13
@@ -762,9 +762,9 @@ TA AB03
 TA AB03
 TA AB03
 TA AB03
-TA AB03 (ARCHERY ONLY)
 TA AB03 (ARCHERY)
 TA AB03 (Archery Only)
+TA AB03 (DOE ONLY - ARCHERY ONLY)
 TA AB03 (do not use)
 TA AB03 - ARCHERY ONLY
 TA35
@@ -967,7 +967,7 @@ Open
 	
 Area
 	
-3 checked in (5 max)
+1 checked in (5 max)
 
 
 Deer Hunting - Archery Only Parent
@@ -978,7 +978,7 @@ Open
 	
 Area
 	
-4 checked in (5 max)
+3 checked in (5 max)
 
 
 Deer Hunting - Archery Only Parent
@@ -989,7 +989,7 @@ Open
 	
 Area
 	
-2 checked in (3 max)
+3 checked in (3 max)
 
 
 Deer Hunting - Archery Only Parent
@@ -1077,7 +1077,7 @@ Open
 	
 Area
 	
-1 checked in (10 max)
+2 checked in (10 max)
 
 
 Deer Hunting - Archery Only Parent
@@ -1099,7 +1099,7 @@ Open
 	
 Area
 	
-2 checked in (4 max)
+3 checked in (4 max)
 
 
 Deer Hunting - Archery Only Parent
@@ -1561,7 +1561,7 @@ Open
 	
 Area
 	
-9 checked in (10 max)
+6 checked in (10 max)
 
 
 Deer Hunting Parent
@@ -1814,7 +1814,7 @@ Open
 	
 Area
 	
-23 checked in (38 max)
+33 checked in (38 max)
 
 
 Deer Hunting Parent
@@ -2100,7 +2100,7 @@ Open
 	
 Area
 	
-7 checked in (10 max)
+3 checked in (10 max)
 
 
 Deer Hunting Parent
@@ -2309,7 +2309,7 @@ Open
 	
 Area
 	
-8 checked in (14 max)
+10 checked in (14 max)
 
 
 Doe Only Hunting Parent
@@ -2342,7 +2342,7 @@ Open
 	
 Area
 	
-3 checked in (5 max)
+1 checked in (5 max)
 
 
 Doe Only Hunting Parent
@@ -2353,7 +2353,7 @@ Open
 	
 Area
 	
-3 checked in (8 max)
+2 checked in (8 max)
 
 
 Doe Only Hunting Parent
@@ -2694,7 +2694,7 @@ Open
 	
 Area
 	
-1 checked in (16 max)
+0 checked in (16 max)
 
 
 Doe Only Hunting Parent
@@ -2710,7 +2710,7 @@ Area
 
 Doe Only Hunting Parent
 	
-TA AB03 (ARCHERY ONLY)
+TA AB03 (DOE ONLY - ARCHERY ONLY)
 	
 Closed
 	
@@ -4080,7 +4080,7 @@ Open
 	
 Area
 	
-0 checked in
+1 checked in
 
 
 Fishing Parent
@@ -4993,7 +4993,7 @@ Open
 	
 Area
 	
-1 checked in (2 max)
+2 checked in (2 max)
 
 
 Handicap Area Parent
@@ -5009,13 +5009,13 @@ Area
 
 Handicap Area Parent
 	
-TA 12HC
+TA 12HC (DOE ONLY)
 	
 Open
 	
 Area
 	
-2 checked in (3 max)
+0 checked in (3 max)
 
 
 Handicap Area Parent
@@ -5147,7 +5147,7 @@ Open
 	
 Area
 	
-1 checked in (2 max)
+0 checked in (2 max)
 
 
 Predator Hunting Parent
@@ -5939,7 +5939,7 @@ Open
 	
 Area
 	
-1 checked in (1 max)
+0 checked in (1 max)
 
 
 Quail Hunting Parent
@@ -5961,7 +5961,7 @@ Open
 	
 Area
 	
-1 checked in (1 max)
+0 checked in (1 max)
 
 
 Quail Hunting Parent
@@ -5983,7 +5983,7 @@ Open
 	
 Area
 	
-1 checked in (1 max)
+0 checked in (1 max)
 
 
 Quail Hunting Parent
@@ -6005,7 +6005,7 @@ Open
 	
 Area
 	
-1 checked in (1 max)
+0 checked in (1 max)
 
 
 Quail Hunting Parent
@@ -6016,7 +6016,7 @@ Open
 	
 Area
 	
-1 checked in (1 max)
+0 checked in (1 max)
 
 
 Quail Hunting Parent
@@ -7985,7 +7985,7 @@ Open
 	
 Area
 	
-0 checked in (1 max)
+1 checked in (1 max)
 
 
 Waterfowl Hunting Parent
@@ -8040,7 +8040,7 @@ Open
 	
 Area
 	
-2 checked in (3 max)
+0 checked in (3 max)
 
 
 Waterfowl Hunting Parent
