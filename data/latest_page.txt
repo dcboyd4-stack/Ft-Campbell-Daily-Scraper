@@ -6,19 +6,19 @@ NOTICE: AREAS DISPLAYING RED ON THE INTERACTIVE MAP OR AREA STATUS LIST ARE CLOS
 
 This policy is set by the installation for the safety of both military and recreational activities.
 
-Thursday, December 17
+Friday, December 18
 
 
-AREA STATUS FOR TODAY 12-17-26
+AREA STATUS FOR TODAY 12-18-26
  PRINT
 Date
-Today 12-17-26
-Tomorrow 12-18-26
-Saturday 12-19-26
+Today 12-18-26
+Tomorrow 12-19-26
 Sunday 12-20-26
 Monday 12-21-26
 Tuesday 12-22-26
 Wednesday 12-23-26
+Thursday 12-24-26
 Status
 Open
 Closed
@@ -967,7 +967,7 @@ Open
 	
 Area
 	
-1 checked in (5 max)
+2 checked in (5 max)
 
 
 Deer Hunting - Archery Only Parent
@@ -978,7 +978,7 @@ Open
 	
 Area
 	
-3 checked in (5 max)
+5 checked in (5 max)
 
 
 Deer Hunting - Archery Only Parent
@@ -989,7 +989,7 @@ Open
 	
 Area
 	
-3 checked in (3 max)
+2 checked in (3 max)
 
 
 Deer Hunting - Archery Only Parent
@@ -1040,11 +1040,11 @@ Deer Hunting - Archery Only Parent
 	
 TA 04 (ARCHERY)
 	
-Closed
+Open
 	
 Area
 	
-0 checked in (29 max)
+17 checked in (29 max)
 
 
 Deer Hunting - Archery Only Parent
@@ -1077,7 +1077,7 @@ Open
 	
 Area
 	
-2 checked in (10 max)
+6 checked in (10 max)
 
 
 Deer Hunting - Archery Only Parent
@@ -1099,7 +1099,7 @@ Open
 	
 Area
 	
-3 checked in (4 max)
+2 checked in (4 max)
 
 
 Deer Hunting - Archery Only Parent
@@ -1183,11 +1183,11 @@ Deer Hunting - Archery Only Parent
 	
 TA 15 (ARCHERY)
 	
-Closed
+Open
 	
 Area
 	
-0 checked in (5 max)
+3 checked in (5 max)
 
 
 Deer Hunting - Archery Only Parent
@@ -1557,11 +1557,11 @@ Deer Hunting - Archery Only Parent
 	
 TA AB03 (ARCHERY)
 	
-Open
+Closed
 	
 Area
 	
-6 checked in (10 max)
+0 checked in (10 max)
 
 
 Deer Hunting Parent
@@ -1810,11 +1810,11 @@ Deer Hunting Parent
 	
 TA 21
 	
-Open
+Closed
 	
 Area
 	
-33 checked in (38 max)
+0 checked in (38 max)
 
 
 Deer Hunting Parent
@@ -1832,11 +1832,11 @@ Deer Hunting Parent
 	
 TA 23
 	
-Closed
+Open
 	
 Area
 	
-0 checked in (31 max)
+27 checked in (31 max)
 
 
 Deer Hunting Parent
@@ -2100,7 +2100,7 @@ Open
 	
 Area
 	
-3 checked in (10 max)
+5 checked in (10 max)
 
 
 Deer Hunting Parent
@@ -2305,11 +2305,11 @@ Doe Only Hunting Parent
 	
 TA 13
 	
-Open
+Closed
 	
 Area
 	
-10 checked in (14 max)
+0 checked in (14 max)
 
 
 Doe Only Hunting Parent
@@ -2338,11 +2338,11 @@ Doe Only Hunting Parent
 	
 TA 15
 	
-Open
+Closed
 	
 Area
 	
-1 checked in (5 max)
+0 checked in (5 max)
 
 
 Doe Only Hunting Parent
@@ -2437,11 +2437,11 @@ Doe Only Hunting Parent
 	
 TA 24
 	
-Closed
+Open
 	
 Area
 	
-0 checked in (8 max)
+4 checked in (8 max)
 
 
 Doe Only Hunting Parent
@@ -2503,11 +2503,11 @@ Doe Only Hunting Parent
 	
 TA 31
 	
-Closed
+Open
 	
 Area
 	
-0 checked in (31 max)
+20 checked in (31 max)
 
 
 Doe Only Hunting Parent
@@ -2683,7 +2683,7 @@ Open
 	
 Area
 	
-1 checked in (31 max)
+0 checked in (31 max)
 
 
 Doe Only Hunting Parent
@@ -4080,7 +4080,7 @@ Open
 	
 Area
 	
-1 checked in
+0 checked in
 
 
 Fishing Parent
@@ -5015,7 +5015,7 @@ Open
 	
 Area
 	
-0 checked in (3 max)
+1 checked in (3 max)
 
 
 Handicap Area Parent
@@ -5143,7 +5143,7 @@ Predator Hunting Parent
 	
 TA 09A
 	
-Open
+Closed
 	
 Area
 	
@@ -5158,7 +5158,7 @@ Open
 	
 Area
 	
-0 checked in (2 max)
+1 checked in (2 max)
 
 
 Predator Hunting Parent
@@ -5682,11 +5682,11 @@ Quail Hunting Parent
 	
 TA 06
 	
-Closed
+Open
 	
 Area
 	
-0 checked in (1 max)
+1 checked in (1 max)
 
 
 Quail Hunting Parent
@@ -5902,7 +5902,7 @@ Quail Hunting Parent
 	
 TA 23
 	
-Open
+Closed
 	
 Area
 	
@@ -5939,14 +5939,14 @@ Open
 	
 Area
 	
-0 checked in (1 max)
+1 checked in (1 max)
 
 
 Quail Hunting Parent
 	
 TA 27
 	
-Open
+Closed
 	
 Area
 	
@@ -5957,7 +5957,7 @@ Quail Hunting Parent
 	
 TA 28
 	
-Open
+Closed
 	
 Area
 	
@@ -5979,7 +5979,7 @@ Quail Hunting Parent
 	
 TA 31
 	
-Open
+Closed
 	
 Area
 	
@@ -6001,7 +6001,7 @@ Quail Hunting Parent
 	
 TA 33
 	
-Open
+Closed
 	
 Area
 	
@@ -6012,7 +6012,7 @@ Quail Hunting Parent
 	
 TA 34
 	
-Open
+Closed
 	
 Area
 	
@@ -6298,7 +6298,7 @@ Raccoon Hunting Parent
 	
 TA 09A
 	
-Open
+Closed
 	
 Area
 	
@@ -6353,7 +6353,7 @@ Raccoon Hunting Parent
 	
 TA 13
 	
-Open
+Closed
 	
 Area
 	
@@ -6430,7 +6430,7 @@ Raccoon Hunting Parent
 	
 TA 19
 	
-Open
+Closed
 	
 Area
 	
@@ -6452,7 +6452,7 @@ Raccoon Hunting Parent
 	
 TA 21
 	
-Open
+Closed
 	
 Area
 	
@@ -6485,7 +6485,7 @@ Raccoon Hunting Parent
 	
 TA 24
 	
-Closed
+Open
 	
 Area
 	
@@ -6815,7 +6815,7 @@ Small Game Hunting Parent
 	
 TA 04
 	
-Open
+Closed
 	
 Area
 	
@@ -6837,7 +6837,7 @@ Small Game Hunting Parent
 	
 TA 06
 	
-Open
+Closed
 	
 Area
 	
@@ -7013,7 +7013,7 @@ Small Game Hunting Parent
 	
 TA 19
 	
-Open
+Closed
 	
 Area
 	
@@ -7068,7 +7068,7 @@ Small Game Hunting Parent
 	
 TA 24
 	
-Open
+Closed
 	
 Area
 	
@@ -7101,11 +7101,11 @@ Small Game Hunting Parent
 	
 TA 27
 	
-Closed
+Open
 	
 Area
 	
-0 checked in (20 max)
+2 checked in (20 max)
 
 
 Small Game Hunting Parent
@@ -8036,7 +8036,7 @@ Waterfowl Hunting Parent
 	
 TA 19
 	
-Open
+Closed
 	
 Area
 	
@@ -8106,7 +8106,7 @@ Open
 	
 Area
 	
-0 checked in (1 max)
+1 checked in (1 max)
 
 
 Waterfowl Hunting Parent
