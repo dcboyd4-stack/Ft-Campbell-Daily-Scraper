@@ -2767,11 +2767,11 @@ Enviromental Recreation Parent
 	
 ROV Course
 	
-Closed
+Open
 	
 Area
 	
-0 checked in
+2 checked in
 
 
 Enviromental Recreation Parent
@@ -4065,7 +4065,7 @@ Fishing Parent
 	
 Cantonment Area
 	
-Closed
+Open
 	
 Area
 	
@@ -4076,7 +4076,7 @@ Fishing Parent
 	
 Clarksville Base
 	
-Closed
+Open
 	
 Area
 	
