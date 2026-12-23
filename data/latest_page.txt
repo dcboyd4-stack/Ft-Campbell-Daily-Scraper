@@ -6,19 +6,19 @@ NOTICE: AREAS DISPLAYING RED ON THE INTERACTIVE MAP OR AREA STATUS LIST ARE CLOS
 
 This policy is set by the installation for the safety of both military and recreational activities.
 
-Tuesday, December 22
+Wednesday, December 23
 
 
-AREA STATUS FOR TODAY 12-22-26
+AREA STATUS FOR TODAY 12-23-26
  PRINT
 Date
-Today 12-22-26
-Tomorrow 12-23-26
-Thursday 12-24-26
+Today 12-23-26
+Tomorrow 12-24-26
 Friday 12-25-26
 Saturday 12-26-26
 Sunday 12-27-26
 Monday 12-28-26
+Tuesday 12-29-26
 Status
 Open
 Closed
@@ -2771,7 +2771,7 @@ Open
 	
 Area
 	
-2 checked in
+0 checked in
 
 
 Enviromental Recreation Parent
