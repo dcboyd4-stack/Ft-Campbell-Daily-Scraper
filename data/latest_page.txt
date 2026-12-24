@@ -6,19 +6,19 @@ NOTICE: AREAS DISPLAYING RED ON THE INTERACTIVE MAP OR AREA STATUS LIST ARE CLOS
 
 This policy is set by the installation for the safety of both military and recreational activities.
 
-Wednesday, December 23
+Thursday, December 24
 
 
-AREA STATUS FOR TODAY 12-23-26
+AREA STATUS FOR TODAY 12-24-26
  PRINT
 Date
-Today 12-23-26
-Tomorrow 12-24-26
-Friday 12-25-26
+Today 12-24-26
+Tomorrow 12-25-26
 Saturday 12-26-26
 Sunday 12-27-26
 Monday 12-28-26
 Tuesday 12-29-26
+Wednesday 12-30-26
 Status
 Open
 Closed
@@ -4065,7 +4065,7 @@ Fishing Parent
 	
 Cantonment Area
 	
-Open
+Closed
 	
 Area
 	
@@ -4076,7 +4076,7 @@ Fishing Parent
 	
 Clarksville Base
 	
-Open
+Closed
 	
 Area
 	
