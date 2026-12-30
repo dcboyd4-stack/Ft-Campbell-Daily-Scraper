@@ -6,19 +6,19 @@ NOTICE: AREAS DISPLAYING RED ON THE INTERACTIVE MAP OR AREA STATUS LIST ARE CLOS
 
 This policy is set by the installation for the safety of both military and recreational activities.
 
-Tuesday, December 29
+Wednesday, December 30
 
 
-AREA STATUS FOR TODAY 12-29-26
+AREA STATUS FOR TODAY 12-30-26
  PRINT
 Date
-Today 12-29-26
-Tomorrow 12-30-26
-Thursday 12-31-26
+Today 12-30-26
+Tomorrow 12-31-26
 Friday 01-01-27
 Saturday 01-02-27
 Sunday 01-03-27
 Monday 01-04-27
+Tuesday 01-05-27
 Status
 Open
 Closed
@@ -2767,7 +2767,7 @@ Enviromental Recreation Parent
 	
 ROV Course
 	
-Closed
+Open
 	
 Area
 	
